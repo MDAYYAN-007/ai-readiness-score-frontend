@@ -777,15 +777,15 @@ export default function Dashboard() {
         </div>
 
         <div className="flex flex-col sm:hidden gap-3 mt-6">
-          <Link 
+          <Link
             href="/upload"
-            className="w-full px-4 py-3 text-center bg-white dark:bg-slate-700 text-slate-900 dark:text-white hover:bg-slate-50 dark:hover:bg-slate-600 rounded-lg transition-colors font-medium cursor-pointer border-2 border-slate-300 dark:border-slate-600 shadow-sm"
+            className="w-full px-4 py-3 text-center bg-slate-800 dark:bg-slate-700 text-white hover:bg-slate-700 dark:hover:bg-slate-600 rounded-lg transition-colors font-medium cursor-pointer shadow-md"
           >
             Run New Assessment
           </Link>
           <button
             onClick={() => window.print()}
-            className="w-full px-4 py-3 bg-blue-600 hover:bg-blue-700 text-white rounded-lg transition-colors font-medium cursor-pointer shadow-sm"
+            className="w-full px-4 py-3 bg-blue-600 hover:bg-blue-700 text-white rounded-lg transition-colors font-medium cursor-pointer shadow-md"
           >
             Download Report
           </button>
